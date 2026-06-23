@@ -1,0 +1,4 @@
+streamlift
+pandas
+numpy
+scikit-learn
